@@ -1,0 +1,29 @@
+Zenvora Club - About Us
+========================
+
+Zenvora is a student-driven technology and innovation club focused on empowering young minds through cutting-edge technology, creativity, and collaboration. Founded with a vision to bridge the gap between academic knowledge and real-world application, Zenvora serves as a hub for students passionate about AI, software development, robotics, and digital innovation.
+
+Mission:
+Our mission is to cultivate a culture of curiosity, continuous learning, and technological excellence. We believe that every student has the potential to become an innovator, and Zenvora provides the platform, mentorship, and resources to make that happen.
+
+Vision:
+To be the leading student technology club that produces future-ready engineers, entrepreneurs, and innovators who make a meaningful impact on society through technology.
+
+What We Do:
+- Conduct regular workshops and hands-on training sessions on emerging technologies
+- Organize hackathons, coding competitions, and tech fests
+- Facilitate industry-academic connections through guest lectures and networking events
+- Provide project mentorship and collaboration opportunities
+- Support members in building portfolios and gaining practical experience
+
+Core Values:
+1. Innovation – We encourage creative thinking and novel problem-solving
+2. Collaboration – Teamwork is at the heart of everything we do
+3. Excellence – We strive for the highest quality in all our endeavors
+4. Inclusivity – We welcome students from all backgrounds and disciplines
+5. Integrity – We uphold honesty, transparency, and ethical conduct
+
+Club Type: Student Technology & Innovation Club
+Year Founded: 2022
+Affiliation: Active student organization at our institution
+Official Name: Zenvora Club (also known as Zenvore AI Bot project)

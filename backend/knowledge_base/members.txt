@@ -1,0 +1,76 @@
+Zenvora Club - Members & Leadership
+=====================================
+
+Executive Committee (2025-2026):
+----------------------------------
+
+President:
+  Name: Kishore S
+  Role: President & Founder
+  Department: Computer Science Engineering
+  Year: 3rd Year
+  Responsibilities: Overall club leadership, strategic direction, external relations
+
+Vice President:
+  Name: Priya R
+  Role: Vice President
+  Department: Information Technology
+  Year: 3rd Year
+  Responsibilities: Internal operations, member coordination, event planning
+
+Secretary:
+  Name: Arjun M
+  Role: Secretary
+  Department: Electronics & Communication Engineering
+  Year: 2nd Year
+  Responsibilities: Documentation, meeting minutes, communication
+
+Treasurer:
+  Name: Divya K
+  Role: Treasurer
+  Department: Computer Science Engineering
+  Year: 2nd Year
+  Responsibilities: Budget management, fund allocation, financial reporting
+
+Technical Lead:
+  Name: Rahul V
+  Role: Technical Lead
+  Department: AI & Data Science
+  Year: 3rd Year
+  Responsibilities: Technical workshops, project mentorship, hackathon coordination
+
+Design Lead:
+  Name: Sneha P
+  Role: Design Lead
+  Department: Information Technology
+  Year: 2nd Year
+  Responsibilities: UI/UX, club branding, posters, social media visuals
+
+Social Media Manager:
+  Name: Arun K
+  Role: Social Media & Marketing
+  Department: Computer Science Engineering
+  Year: 1st Year
+  Responsibilities: Instagram, LinkedIn, WhatsApp group management
+
+Event Coordinator:
+  Name: Meena J
+  Role: Event Coordinator
+  Department: Mechanical Engineering
+  Year: 2nd Year
+  Responsibilities: Event logistics, venue booking, volunteer management
+
+Core Members:
+--------------
+Zenvora currently has 150+ active members across all departments and years.
+Core members are selected through an application process and actively contribute to club activities.
+
+How to Become a Member:
+------------------------
+1. Fill out the membership form on the Zenvora website
+2. Pay the annual membership fee of ₹100
+3. Attend the orientation session
+4. Choose a team to join (Technical, Design, Events, Social Media)
+
+Annual membership fee: ₹100
+Benefits: Access to all workshops, events, certificate of participation, networking opportunities, project collaboration

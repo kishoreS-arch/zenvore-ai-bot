@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Users collection – only the owner can read/write their own document
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Sessions – owners only
+    match /sessions/{sessionId} {
+      allow read, write: if request.auth != null
+        && request.auth.uid == resource.data.uid;
+
+      // Allow creating new sessions
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid;
+
+      // Messages sub-collection
+      match /messages/{messageId} {
+        // Only allow if user owns the parent session
+        allow read, write: if request.auth != null
+          && get(/databases/$(database)/documents/sessions/$(sessionId)).data.uid
+             == request.auth.uid;
+      }
+    }
+  }
+}

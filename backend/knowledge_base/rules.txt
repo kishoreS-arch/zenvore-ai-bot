@@ -1,0 +1,55 @@
+Zenvora Club - Rules & Code of Conduct
+========================================
+
+General Rules:
+---------------
+1. Respect All Members: Every member, regardless of year, department, or skill level, deserves respect. Harassment, discrimination, or bullying of any kind is strictly prohibited.
+
+2. Attendance: Members are expected to attend at least 70% of club activities and meetings they have committed to. Consistent absence without prior notice may result in membership review.
+
+3. Punctuality: Be on time for all workshops, meetings, and events. Latecomers may not be allowed entry once the session has started.
+
+4. Active Participation: Membership in Zenvora requires active participation. Simply holding a membership card is not enough — engage in projects, events, and discussions.
+
+5. Honest Communication: Be transparent about your availability, skills, and contributions. Do not claim others' work as your own.
+
+6. No Plagiarism: During hackathons, coding competitions, or project submissions, all work must be original. Plagiarism leads to immediate disqualification and potential membership cancellation.
+
+7. Responsible Use of Resources: Club equipment, tools, and resources are for collective use. Handle them with care and return them promptly.
+
+8. Social Media Conduct: When representing Zenvora online, maintain a professional and positive tone. Do not post unauthorized content using the Zenvora name or handle.
+
+9. Confidentiality: Internal communications, member data, and club strategies shared within Zenvora are confidential and should not be shared outside without permission.
+
+10. No Political or Religious Content: Zenvora is a neutral, inclusive space. No political or religious discussions are permitted in club activities or communications.
+
+Code of Conduct for Events:
+-----------------------------
+- Register and confirm attendance before the deadline
+- Do not share event access codes or links with non-registered participants
+- Follow all instructions from the organizing team
+- Clean up after yourself in event venues
+- Report any issues or concerns to the event coordinator
+
+Hackathon Rules:
+-----------------
+- Teams must consist of 2-4 members
+- All code must be written during the hackathon timeframe
+- Use of pre-built templates is allowed but must be disclosed
+- External APIs and open-source libraries are permitted
+- Projects must align with the announced theme
+- Any attempt to cheat, plagiarize, or sabotage other teams leads to disqualification
+
+Consequences for Rule Violations:
+-----------------------------------
+- First offense: Verbal warning from the President or EC
+- Second offense: Written warning and probationary period
+- Third offense: Suspension or permanent removal from the club
+- Serious violations (harassment, plagiarism, theft): Immediate expulsion
+
+Grievance Redressal:
+---------------------
+Members with complaints or concerns can reach out to:
+- Any Executive Committee member
+- Email: zenvora.club@gmail.com
+All grievances will be handled confidentially and fairly.

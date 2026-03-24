@@ -1,0 +1,51 @@
+Zenvora Club - Events & Activities
+====================================
+
+Upcoming Events (2026):
+------------------------
+
+1. ZenHack 2026 – Annual Hackathon
+   Date: April 15-16, 2026
+   Duration: 24 hours
+   Venue: Main Auditorium, College Campus
+   Description: Our flagship annual hackathon where teams of 2-4 students build innovative projects around a central theme announced at the event. Prizes worth ₹50,000 up for grabs.
+   Registration: Open to all students from any college
+   Theme: AI for Social Good
+
+2. TechTalk Series – Guest Lecture
+   Date: April 5, 2026
+   Time: 2:00 PM – 4:00 PM
+   Speaker: Industry professionals from top tech companies
+   Topic: "Building Scalable AI Applications in 2026"
+   Venue: Seminar Hall B
+
+3. CodeSprint – Weekly Competitive Programming
+   Frequency: Every Saturday, 10:00 AM – 12:00 PM
+   Platform: Online (Zenvora Discord Server + HackerRank)
+   Open to: All Zenvora members
+
+4. AI Workshop Series – 4-Week Bootcamp
+   Start Date: May 1, 2026
+   Duration: 4 Saturdays (4 hours each)
+   Topics Covered:
+     - Week 1: Python for AI & ML Fundamentals
+     - Week 2: Machine Learning with Scikit-Learn
+     - Week 3: Deep Learning with PyTorch
+     - Week 4: Building & Deploying AI Apps
+   Fee: Free for Zenvora members | ₹200 for non-members
+
+5. Project Exhibition – Zenvora Showcase
+   Date: June 10, 2026
+   Description: Members showcase projects they've built during the semester. Open to the public and industry judges.
+
+Past Events (Highlights):
+--------------------------
+- ZenHack 2025 – 200+ participants, 50+ teams, 1st Prize won by Team "NeuralNomads"
+- Web Dev Bootcamp 2025 – 3-day intensive with 80 attendees
+- Robotics Workshop 2024 – Intro to Arduino and IoT with 60 participants
+- Inter-College Quiz 2024 – Technology quiz with 15 colleges participating
+
+How to Participate:
+- Follow Zenvora on Instagram (@zenvora_club) for event announcements
+- Join the WhatsApp group for instant updates
+- Register on the Zenvora website

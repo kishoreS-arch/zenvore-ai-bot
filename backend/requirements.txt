@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+groq
+firebase-admin
+sentence-transformers
+faiss-cpu
+numpy
+pydantic
+httpx

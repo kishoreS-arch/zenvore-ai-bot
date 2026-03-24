@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0f0f13] text-[#e8e8f0] font-sans h-screen overflow-hidden;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  .bubble-user {
+    @apply bg-zenvora-500 text-white rounded-2xl rounded-br-sm px-4 py-3;
+  }
+  .bubble-ai {
+    @apply glass text-gray-100 rounded-2xl rounded-bl-sm px-4 py-3;
+  }
+}

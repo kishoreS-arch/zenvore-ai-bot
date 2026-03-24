@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Build output
+frontend/dist/
+
+# Environment variables (DO NOT COMMIT)
+.env
+backend/.env
+frontend/.env
+
+# Firebase credentials (DO NOT COMMIT)
+backend/firebase_credentials.json
+
+# FAISS index (regenerated at runtime)
+backend/*.faiss
+backend/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Capacitor
+android/
+ios/
